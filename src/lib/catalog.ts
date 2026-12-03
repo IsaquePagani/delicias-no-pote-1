@@ -50,6 +50,61 @@ const FALLBACK_PRODUCTS: Product[] = [
     is_available: true,
     is_featured: false,
   },
+  {
+    id: "fb-5",
+    title: "Bolo de Pote de Chocolate",
+    description:
+      "Massa de chocolate fofinha em camadas com creme de chocolate e cobertura cremosa.",
+    price: 15,
+    category: "bolos",
+    image_url: null,
+    is_available: true,
+    is_featured: false,
+  },
+  {
+    id: "fb-6",
+    title: "Bolo de Pote de Oreo",
+    description:
+      "Camadas de massa de chocolate e creme branco com pedacinhos de biscoito Oreo.",
+    price: 15,
+    category: "bolos",
+    image_url: null,
+    is_available: true,
+    is_featured: false,
+  },
+  {
+    id: "fb-7",
+    title: "Bolo de Pote de Morango",
+    description:
+      "Massa branca fofinha com creme e morangos frescos em cada camada.",
+    price: 15,
+    category: "bolos",
+    image_url: null,
+    is_available: true,
+    is_featured: false,
+  },
+  {
+    id: "fb-8",
+    title: "Bolo de Pote de Ninho",
+    description:
+      "Massa branca com creme de leite Ninho bem cremoso, no ponto certo de doçura.",
+    price: 15,
+    category: "bolos",
+    image_url: null,
+    is_available: true,
+    is_featured: false,
+  },
+  {
+    id: "fb-9",
+    title: "Mousse de Chocolate",
+    description:
+      "Mousse aerado e cremoso de chocolate, geladinho e bem chocolatudo.",
+    price: 10,
+    category: "mousses",
+    image_url: null,
+    is_available: true,
+    is_featured: false,
+  },
 ];
 
 /** Sem avisos de exemplo: o banner "Hoje" só aparece quando você cadastra um no /admin. */
