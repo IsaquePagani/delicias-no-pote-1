@@ -99,7 +99,7 @@ const FALLBACK_PRODUCTS: Product[] = [
       "Mousse aerado e cremoso de chocolate, geladinho e bem chocolatudo.",
     price: 10,
     category: "mousses",
-    image_url: null,
+    image_url: "/produtos/mousse-chocolate.jpg",
     is_available: true,
     is_featured: false,
   },
