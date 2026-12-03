@@ -1,10 +1,8 @@
-import { createServerClient } from "./supabase";
 import type { Product, Promotion } from "./types";
 
 /**
- * Dados de emergência: mesma carga do seed.sql, usada quando o Supabase
- * ainda não está configurado (dev local, preview da Vercel, primeiro deploy).
- * Assim o site nunca fica vazio.
+ * Cardápio do site. Para adicionar, remover ou editar produtos, altere esta lista
+ * (fotos em /public/produtos) e faça um novo deploy.
  */
 const FALLBACK_PRODUCTS: Product[] = [
   {
@@ -107,36 +105,16 @@ const FALLBACK_PRODUCTS: Product[] = [
   },
 ];
 
-/** Sem avisos de exemplo: o banner "Hoje" só aparece quando você cadastra um no /admin. */
+/** Sem avisos: o banner "Hoje" fica oculto. */
 const FALLBACK_PROMOTIONS: Promotion[] = [];
 
+/** O cardápio vem direto deste arquivo: não depende de banco de dados. */
 export async function getProducts(): Promise<Product[]> {
-  const supabase = createServerClient();
-  if (!supabase) return FALLBACK_PRODUCTS;
-
-  const { data, error } = await supabase
-    .from("products")
-    .select("*")
-    .eq("is_available", true)
-    .order("is_featured", { ascending: false })
-    .order("title", { ascending: true });
-
-  if (error || !data || data.length === 0) return FALLBACK_PRODUCTS;
-  return data as Product[];
+  return FALLBACK_PRODUCTS;
 }
 
 export async function getPromotions(): Promise<Promotion[]> {
-  const supabase = createServerClient();
-  if (!supabase) return FALLBACK_PROMOTIONS;
-
-  const { data, error } = await supabase
-    .from("promotions")
-    .select("*")
-    .eq("active", true)
-    .order("day_of_week", { ascending: true });
-
-  if (error || !data || data.length === 0) return FALLBACK_PROMOTIONS;
-  return data as Promotion[];
+  return FALLBACK_PROMOTIONS;
 }
 
 export function promotionForDay(
