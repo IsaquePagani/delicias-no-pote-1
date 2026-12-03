@@ -55,7 +55,7 @@ const FALLBACK_PRODUCTS: Product[] = [
       "Massa de chocolate fofinha em camadas com creme de chocolate e cobertura cremosa.",
     price: 15,
     category: "bolos",
-    image_url: null,
+    image_url: "/produtos/bolo-chocolate.jpg",
     is_available: true,
     is_featured: false,
   },
