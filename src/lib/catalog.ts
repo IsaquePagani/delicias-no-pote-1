@@ -77,7 +77,7 @@ const FALLBACK_PRODUCTS: Product[] = [
       "Massa branca fofinha com creme e morangos frescos em cada camada.",
     price: 15,
     category: "bolos",
-    image_url: null,
+    image_url: "/produtos/bolo-morango.jpg",
     is_available: true,
     is_featured: false,
   },
