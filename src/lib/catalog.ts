@@ -66,7 +66,7 @@ const FALLBACK_PRODUCTS: Product[] = [
       "Camadas de massa de chocolate e creme branco com pedacinhos de biscoito Oreo.",
     price: 15,
     category: "bolos",
-    image_url: null,
+    image_url: "/produtos/bolo-oreo.jpg",
     is_available: true,
     is_featured: false,
   },
